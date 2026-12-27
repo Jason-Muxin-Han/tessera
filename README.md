@@ -183,3 +183,7 @@ internal/engine  sessions, DDL, DML, vacuum, consistency check
 internal/wire    wire protocol
 internal/server  TCP server
 ```
+
+## License
+
+MIT. See [LICENSE](LICENSE).
